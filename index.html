@@ -1,0 +1,169 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0b1220"><title>Agaa Biz | دليل إدارة الأعمال</title><meta name="description" content="تطبيق ذكي لتعلم أسس إدارة الأعمال بسهولة: دروس، اختبارات، بطاقات مراجعة، حاسبات، محاكي مشروع ومستشار ذكي. من Agaa.">
+<link rel="manifest" href="biz.webmanifest"><link rel="icon" href="biz-192.png"><link rel="apple-touch-icon" href="biz-192.png">
+<style>
+:root{--bg:#0b1220;--bg2:#111a2e;--card:rgba(255,255,255,.06);--card2:rgba(255,255,255,.1);--br:rgba(255,255,255,.12);--tx:#eef2fb;--mu:#9aa7c2;--gold:#f6c453;--gold2:#ffdf8e;--ok:#3ed598;--bad:#ff6b7a;--ac:#5b9dff}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}html,body{margin:0;background:var(--bg);color:var(--tx);font-family:system-ui,'Segoe UI',Tahoma,Arial,sans-serif;line-height:1.7}
+body{background:radial-gradient(900px 500px at 85% -10%,#1d2f63 0,transparent 60%),radial-gradient(700px 400px at -10% 20%,#3a2a0f55 0,transparent 60%),var(--bg);min-height:100vh;padding-bottom:84px}
+#app{max-width:760px;margin:0 auto;padding:14px 14px 20px}
+h1,h2,h3{margin:0}button{font:inherit;color:inherit;cursor:pointer}
+.top{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.logo{width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,var(--gold),#e08a1e);display:grid;place-items:center;font-size:22px;color:#1b1200;box-shadow:0 6px 18px #f6c45344}
+.top .tt{flex:1}.top .tt b{font-size:18px;display:block;line-height:1.2}.top .tt small{color:var(--mu)}
+.chip{background:var(--card);border:1px solid var(--br);border-radius:999px;padding:5px 11px;font-size:13px;display:inline-flex;gap:5px;align-items:center;white-space:nowrap}
+.card{background:var(--card);border:1px solid var(--br);border-radius:18px;padding:14px;backdrop-filter:blur(8px)}
+.hero{background:linear-gradient(135deg,#1c2f66,#2a1f55 60%,#4a3512);border:1px solid #ffffff22;border-radius:22px;padding:16px;position:relative;overflow:hidden;margin-bottom:12px}
+.hero:after{content:"";position:absolute;inset:auto -40px -60px auto;width:180px;height:180px;border-radius:50%;background:radial-gradient(#f6c45355,transparent 70%)}
+.bar{height:9px;background:#ffffff1c;border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),#ff9b3d);border-radius:9px;transition:width .6s}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.cc{position:relative;overflow:hidden;text-align:right;border:1px solid var(--br);background:var(--card);border-radius:18px;padding:14px;display:block;width:100%}
+.cc .ic{font-size:28px}.cc b{display:block;margin-top:4px;font-size:15px;line-height:1.35}.cc small{color:var(--mu);display:block;margin:2px 0 8px;font-size:12px;line-height:1.4}
+.cc:before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:var(--c)}
+.sec{margin:18px 2px 8px;font-weight:700;display:flex;justify-content:space-between;align-items:center}
+.btn{border:0;border-radius:14px;padding:12px 16px;font-weight:700;background:linear-gradient(135deg,var(--gold),#ec9a2c);color:#1b1200}
+.btn.g{background:var(--card2);color:var(--tx);border:1px solid var(--br)}.btn.full{width:100%}.btn:disabled{opacity:.5}
+.row{display:flex;gap:8px;align-items:center}.sp{flex:1}
+nav{position:fixed;bottom:0;inset-inline:0;background:#0b1220ee;backdrop-filter:blur(14px);border-top:1px solid var(--br);display:flex;justify-content:center;padding:6px 6px calc(6px + env(safe-area-inset-bottom));z-index:20}
+nav div{display:flex;max-width:760px;width:100%}nav button{flex:1;background:none;border:0;padding:6px 2px;color:var(--mu);font-size:11px;display:flex;flex-direction:column;align-items:center;gap:1px}
+nav button span{font-size:21px;filter:grayscale(.6)}nav button.on{color:var(--gold)}nav button.on span{filter:none;transform:translateY(-2px)}
+.lesson h2{color:var(--gold2);margin:18px 0 6px;font-size:18px}.lesson p{margin:6px 0}.lesson ul{margin:6px 0;padding-inline-start:20px}.lesson li{margin:4px 0}
+.lesson .ex{background:#5b9dff1a;border-inline-start:4px solid var(--ac);padding:10px 12px;border-radius:10px;margin:10px 0}
+.lesson .wn{background:#f6c4531a;border-inline-start:4px solid var(--gold);padding:10px 12px;border-radius:10px;margin:10px 0}
+.lesson .fm{background:#3ed5981a;border:1px dashed var(--ok);padding:10px 12px;border-radius:10px;margin:10px 0;font-weight:700;direction:rtl}
+.term{display:flex;gap:10px;padding:10px 0;border-bottom:1px solid var(--br)}.term:last-child{border:0}.term b{color:var(--gold2)}.term em{color:var(--mu);font-size:12px;font-style:normal;direction:ltr;display:block}
+.opt{display:block;width:100%;text-align:right;background:var(--card);border:1.5px solid var(--br);border-radius:14px;padding:12px 14px;margin:8px 0}
+.opt.ok{border-color:var(--ok);background:#3ed59826}.opt.no{border-color:var(--bad);background:#ff6b7a26}
+.fc{perspective:900px;height:230px;margin:10px 0}.fc div{position:relative;width:100%;height:100%;transition:transform .5s;transform-style:preserve-3d}.fc.f div{transform:rotateY(180deg)}
+.fc section{position:absolute;inset:0;backface-visibility:hidden;border-radius:22px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:18px;text-align:center;border:1px solid var(--br)}
+.fc .a{background:linear-gradient(135deg,#1c2f66,#2a2a63)}.fc .b{background:linear-gradient(135deg,#4a3512,#2a1f55);transform:rotateY(180deg)}
+input,textarea,select{width:100%;background:#ffffff0d;border:1px solid var(--br);border-radius:12px;color:var(--tx);padding:11px;font:inherit}
+label{font-size:13px;color:var(--mu);display:block;margin:10px 0 4px}
+.res{background:#f6c4531a;border:1px solid #f6c45355;border-radius:14px;padding:12px;margin-top:12px;font-weight:700}
+.msg{max-width:88%;padding:10px 13px;border-radius:16px;margin:8px 0;white-space:pre-wrap;word-wrap:break-word}.msg.u{background:linear-gradient(135deg,var(--gold),#ec9a2c);color:#1b1200;margin-inline-start:auto;border-end-start-radius:4px}.msg.a{background:var(--card2);border:1px solid var(--br);border-end-end-radius:4px}
+.back{background:none;border:0;color:var(--mu);padding:4px 0;font-size:14px}
+.toast{position:fixed;top:14px;inset-inline:14px;max-width:420px;margin:auto;background:#1b2745;border:1px solid var(--gold);border-radius:14px;padding:11px 14px;z-index:50;animation:pop .3s}
+@keyframes pop{from{transform:translateY(-20px);opacity:0}}
+.ring{--p:0;width:74px;height:74px;border-radius:50%;background:conic-gradient(var(--gold) calc(var(--p)*1%),#ffffff1c 0);display:grid;place-items:center;flex:none}.ring b{background:#16203a;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;font-size:15px}
+.tag{font-size:11px;background:#ffffff14;border-radius:8px;padding:2px 7px;color:var(--mu)}
+.kpi{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0}.kpi div{background:var(--card);border:1px solid var(--br);border-radius:12px;padding:8px;text-align:center}.kpi b{display:block;font-size:17px;color:var(--gold2)}.kpi small{color:var(--mu);font-size:11px}
+.lock{opacity:.45}.badge{display:inline-block;margin:3px;padding:6px 10px;border-radius:12px;background:var(--card2);font-size:13px}
+@media(min-width:600px){.grid{grid-template-columns:1fr 1fr 1fr}}
+.credit{text-align:center;margin:26px 0 8px;padding:12px;border-top:1px dashed var(--br);color:var(--gold2);font-size:14px}.credit small{color:var(--mu)}
+details>summary{cursor:pointer;font-weight:700;list-style:none}details>summary::-webkit-details-marker{display:none}details[open]>summary{margin-bottom:8px;color:var(--gold2)}
+.fx{list-style:none;background:#3ed5981a;border:1px dashed var(--ok);border-radius:8px;padding:4px 8px;direction:rtl}
+.mth{direction:ltr;text-align:left;unicode-bidi:isolate;font-size:17px;margin-top:4px;font-family:ui-monospace,Menlo,monospace}
+label.btn{display:block;cursor:pointer;padding:12px}
+</style></head><body><div id="app"></div><nav><div id="nav"></div></nav><script>
+// ===== المنهج: كل مقرر = وحدات؛ كل وحدة = درس + مصطلحات + أسئلة =====
+const C=[];
+const U=(t,body,terms,qs)=>({t,body,terms:terms||[],qs:qs||[]});
+C.push({id:'mgmt',t:'مبادئ الإدارة',en:'Principles of Management',ic:'🏛️',col:'#5b9dff',d:'أساس كل شيء: ماذا يفعل المدير؟ وكيف تُدار المنظمات؟',u:[
+U('ما هي الإدارة؟',`## تعريف الإدارة
+الإدارة هي **تحقيق أهداف المنظمة عن طريق الآخرين** باستخدام الموارد المتاحة (بشرية، مالية، مادية، معلومات) بكفاءة وفعالية.
+## الكفاءة والفعالية
+- **الكفاءة (Efficiency):** أن تعمل الشيء بطريقة صحيحة، أي أقل تكلفة لنفس النتيجة.
+- **الفعالية (Effectiveness):** أن تعمل الشيء الصحيح، أي تحقق الهدف المطلوب فعلاً.
+## مستويات الإدارة
+- **عليا:** رسم الاستراتيجية (المدير العام، مجلس الإدارة).
+- **وسطى:** تنفيذ الخطط وتنسيق الأقسام (مدير القسم).
+- **دنيا (إشرافية):** متابعة العمل اليومي (المشرف، رئيس الوردية).
+## مهارات المدير (Katz)
+- **فنية:** معرفة العمل نفسه، وتهم الإدارة الدنيا أكثر.
+- **إنسانية:** التعامل مع الناس، وتلزم كل المستويات.
+- **ذهنية (فكرية):** رؤية الصورة الكبيرة، وتهم الإدارة العليا أكثر.
+> مثال: صاحب مخبز يشتري دقيقاً أرخص بجودة سيئة؛ هذا كفاءة بلا فعالية. لأن الزبائن سيتركونه.`,
+[['الإدارة','Management','تحقيق أهداف المنظمة عن طريق الآخرين بكفاءة وفعالية.'],['الكفاءة','Efficiency','استخدام الموارد بأقل تكلفة ممكنة (عمل الشيء بشكل صحيح).'],['الفعالية','Effectiveness','تحقيق الأهداف المطلوبة (عمل الشيء الصحيح).'],['المهارة الذهنية','Conceptual skill','القدرة على رؤية المنظمة ككل وتحليل المواقف المعقدة.']],
+[['أي مما يلي يصف «الفعالية»؟',['تقليل التكلفة فقط','تحقيق الهدف المطلوب','زيادة عدد الموظفين','سرعة إنجاز العمل'],1,'الفعالية = عمل الشيء الصحيح أي تحقيق الأهداف.'],['المهارة التي تهم الإدارة العليا أكثر من غيرها هي:',['الفنية','اليدوية','الذهنية (الفكرية)','الكتابية'],2,'الإدارة العليا تحتاج رؤية شاملة واستراتيجية.'],['مدير القسم يقع في مستوى الإدارة:',['العليا','الوسطى','الدنيا','التنفيذية'],1,'مديرو الأقسام هم الإدارة الوسطى.']]),
+U('وظائف المدير وأدواره',`## الوظائف الأربع (POLC)
+1. **التخطيط (Planning):** تحديد الأهداف وطرق تحقيقها.
+2. **التنظيم (Organizing):** توزيع المهام والسلطات وبناء الهيكل.
+3. **التوجيه / القيادة (Leading):** تحفيز الأفراد وتوجيههم.
+4. **الرقابة (Controlling):** مقارنة الأداء الفعلي بالمخطط وتصحيح الانحراف.
+## أدوار المدير (Mintzberg)
+- **شخصية:** رمز المنظمة، قائد، حلقة وصل.
+- **معلوماتية:** يرصد المعلومات، ينشرها، ويتحدث باسم المنظمة.
+- **قرارية:** رائد أعمال، يعالج الأزمات، يوزع الموارد، يفاوض.
+! الوظائف تعمل كحلقة مستمرة: الرقابة تكشف الانحراف فتعود للتخطيط من جديد.
+> مثال: مدير مطعم يضع هدف مبيعات الشهر (تخطيط)، ويوزع العاملين على الورديات (تنظيم)، ويحفزهم بمكافأة (توجيه)، ويراجع المبيعات آخر الأسبوع (رقابة).`,
+[['التخطيط','Planning','تحديد الأهداف ورسم الطرق والوسائل لتحقيقها.'],['التنظيم','Organizing','توزيع الأعمال والسلطات وتنسيق الموارد.'],['الرقابة','Controlling','قياس الأداء ومقارنته بالمعايير وتصحيح الانحرافات.'],['دور المفاوض','Negotiator role','أحد الأدوار القرارية عند منتزبرغ.']],
+[['مقارنة الأداء الفعلي بالمخطط هي وظيفة:',['التخطيط','التنظيم','التوجيه','الرقابة'],3,'هذا هو جوهر الرقابة.'],['تحفيز الموظفين وقيادتهم يدخل ضمن:',['التخطيط','التوجيه/القيادة','الرقابة','التنظيم'],1,'التوجيه يشمل القيادة والتحفيز والاتصال.'],['حين يعالج المدير أزمة مفاجئة فهو يؤدي دور:',['الرمز','المتحدث','معالج الاضطرابات','حلقة الوصل'],2,'معالجة الأزمات دور قراري.']]),
+U('المدارس الفكرية في الإدارة',`## تطور الفكر الإداري
+- **الإدارة العلمية (Taylor):** دراسة الحركة والزمن، أفضل طريقة واحدة للعمل، حوافز على الإنتاج.
+- **الإدارة الإدارية (Fayol):** ركّز على المدير وليس العامل، ووضع 14 مبدأً، منها: تقسيم العمل، السلطة والمسؤولية، وحدة الأمر، وحدة التوجيه، المركزية، تدرج السلطة (السلم الرئاسي)، روح الفريق.
+- **البيروقراطية (Weber):** قواعد مكتوبة، تسلسل هرمي، تخصص، تعيين بالكفاءة.
+- **العلاقات الإنسانية (Mayo):** تجارب هاوثورن أثبتت أن الاهتمام بالعاملين والعلاقات الاجتماعية يرفع الإنتاج.
+- **المدخل الموقفي:** لا توجد طريقة مثلى دائماً؛ الأسلوب يعتمد على الموقف.
+! الفكرة: كل مدرسة ظهرت لحل مشكلة زمانها، وبعضها ما زال مستخدماً.
+> مثال: مصنع يحدد زمناً قياسياً لكل عملية (تايلور)، ويضع لائحة مكتوبة بالوظائف (فيبر)، ويهتم برضا العاملين (مايو).`,
+[['الإدارة العلمية','Scientific Management','مدرسة تايلور: رفع الكفاءة بدراسة الحركة والزمن.'],['وحدة الأمر','Unity of command','كل موظف يتلقى أوامره من رئيس واحد فقط (فايول).'],['البيروقراطية','Bureaucracy','تنظيم رسمي قائم على القواعد والتسلسل (ماكس فيبر).'],['تجارب هاوثورن','Hawthorne studies','أظهرت أثر العوامل الاجتماعية والاهتمام على الإنتاجية.']],
+[['صاحب «الإدارة العلمية» هو:',['فايول','تايلور','فيبر','مايو'],1,'فريدريك تايلور.'],['مبدأ «وحدة الأمر» يعني:',['رئيس واحد لكل مرؤوس','هدف واحد للمنظمة','مركزية كاملة','أجر موحد'],0,'من مبادئ فايول.'],['تجارب هاوثورن ارتبطت بمدرسة:',['العلمية','البيروقراطية','العلاقات الإنسانية','النظم'],2,'بقيادة إلتون مايو.']]),
+U('التخطيط واتخاذ القرار',`## أنواع الخطط
+- **استراتيجية:** طويلة المدى (3 إلى 5 سنوات أو أكثر) وتضعها الإدارة العليا.
+- **تكتيكية:** متوسطة المدى، تترجم الاستراتيجية للأقسام.
+- **تشغيلية:** قصيرة المدى (يومية، أسبوعية، شهرية).
+## الأهداف الذكية SMART
+محددة (Specific)، قابلة للقياس (Measurable)، قابلة للتحقيق (Achievable)، واقعية/ذات صلة (Relevant)، محددة بزمن (Time-bound).
+## تحليل SWOT
+نقاط **القوة** و**الضعف** (داخلية)، **الفرص** و**التهديدات** (خارجية).
+## خطوات القرار الرشيد
+تحديد المشكلة ← جمع المعلومات ← وضع البدائل ← تقييمها ← اختيار الأفضل ← التنفيذ ← المتابعة.
+> مثال: «أرفع مبيعات المتجر 20% خلال 6 أشهر» هدف SMART، أما «أزيد المبيعات» فهدف غامض.`,
+[['التحليل الرباعي','SWOT','قوة وضعف (داخلي) وفرص وتهديدات (خارجي).'],['الإدارة بالأهداف','MBO','يتفق المدير والمرؤوس على أهداف ويقاس الأداء بها.'],['الخطة الاستراتيجية','Strategic plan','خطة طويلة المدى للإدارة العليا لتحديد اتجاه المنظمة.']],
+[['أي مما يلي عامل خارجي في SWOT؟',['نقطة قوة','نقطة ضعف','فرصة','كفاءة العاملين'],2,'الفرص والتهديدات خارجية.'],['الهدف «نرفع المبيعات» ينقصه:',['قابلية القياس والزمن','الاسم','الألوان','المدير'],0,'لا يوضح المقدار ولا المدة.'],['الخطة قصيرة المدى تسمى:',['استراتيجية','تشغيلية','عليا','رمزية'],1,'الخطط التشغيلية قصيرة المدى.']]),
+U('الهيكل التنظيمي',`## ما هو؟
+الهيكل التنظيمي يوضح **توزيع المهام والسلطات وخطوط الاتصال** داخل المنظمة، ويظهر عادة في «خريطة تنظيمية».
+## أنواع الهياكل
+- **الوظيفي:** أقسام حسب الوظيفة (إنتاج، تسويق، مالية). يعطي تخصصاً، لكن قد يضعف التنسيق.
+- **القطاعي (حسب المنتج/المنطقة):** كل قطاع مستقل، مناسب للشركات الكبيرة.
+- **المصفوفي:** الموظف له رئيسان (وظيفي ومشروع)، ويفيد المشاريع لكنه قد يسبب تعارضاً.
+## مفاهيم مهمة
+- **نطاق الإشراف:** عدد من يرأسهم مدير واحد.
+- **المركزية واللامركزية:** هل القرار بيد القمة أم يفوّض للأدنى؟
+- **التفويض:** منح الصلاحية مع بقاء المسؤولية النهائية على المفوِّض.
+> مثال: سلسلة صيدليات بفروع في عدة مدن غالباً تعتمد هيكلاً قطاعياً جغرافياً.`,
+[['الهيكل التنظيمي','Organizational structure','الإطار الرسمي لتوزيع المهام والسلطات.'],['نطاق الإشراف','Span of control','عدد المرؤوسين تحت إشراف مدير واحد.'],['التفويض','Delegation','منح المرؤوس صلاحية لأداء مهمة مع بقاء المسؤولية على المفوِّض.']],
+[['الهيكل الذي يجمع الأنشطة حسب الوظيفة هو:',['المصفوفي','القطاعي','الوظيفي','الشبكي'],2,'الهيكل الوظيفي.'],['ازدواج الرئاسة (رئيسان) مميز لهيكل:',['وظيفي','مصفوفي','بسيط','هرمي'],1,'المصفوفي.'],['عدد المرؤوسين لكل مدير يسمى:',['السلطة','نطاق الإشراف','التفويض','المركزية'],1,'Span of control.']])
+]});
+C.push({id:'acct',t:'مبادئ المحاسبة',en:'Principles of Accounting',ic:'📒',col:'#3ed598',d:'لغة المال: سجّل، صنّف، لخّص، وافهم القوائم المالية.',u:[
+U('ما هي المحاسبة؟',`## التعريف
+المحاسبة نظام **لتسجيل وتصنيف وتلخيص** العمليات المالية ثم **توصيل المعلومات** لمن يتخذ القرارات.
+## الفروع
+- **المحاسبة المالية:** قوائم للجهات الخارجية (مستثمرون، بنوك، ضرائب).
+- **المحاسبة الإدارية:** تقارير داخلية للمديرين لاتخاذ القرارات.
+- **محاسبة التكاليف:** حساب تكلفة المنتج أو الخدمة.
+## الفروض والمبادئ المحاسبية
+- **وحدة النقد:** القياس بعملة موحدة.
+- **الاستمرارية:** المنشأة مستمرة وليس لها نية تصفية.
+- **الفترة المحاسبية:** تقسيم الحياة لفترات (سنة غالباً).
+- **الاستحقاق:** تسجيل الإيراد عند اكتسابه والمصروف عند حدوثه، لا عند الدفع.
+- **التكلفة التاريخية:** تسجيل الأصل بتكلفة شرائه.
+> مثال: بعت بضاعة بالأجل في ديسمبر، فالإيراد يسجل في ديسمبر ولو قبضت المال في يناير (أساس الاستحقاق).`,
+[['الاستحقاق','Accrual basis','تسجيل الإيراد والمصروف في فترة حدوثهما بغض النظر عن النقد.'],['الاستمرارية','Going concern','افتراض بقاء المنشأة في العمل للمستقبل المنظور.'],['التكلفة التاريخية','Historical cost','تسجيل الأصول بتكلفة اقتنائها.']],
+[['تسجيل الإيراد عند اكتسابه لا عند القبض هو أساس:',['النقدية','الاستحقاق','التقدير','الاستمرارية'],1,'الاستحقاق.'],['المحاسبة التي تخدم المديرين داخل المنشأة:',['المالية','الإدارية','الحكومية','الضريبية'],1,'المحاسبة الإدارية.'],['الأصول تسجل عادة بـ:',['القيمة السوقية','التكلفة التاريخية','القيمة التقديرية','سعر المنافس'],1,'مبدأ التكلفة التاريخية.']]),
+U('معادلة المحاسبة',`## المعادلة الأساسية
+= الأصول = الخصوم + حقوق الملكية
+- **الأصول (Assets):** ما تملكه المنشأة (نقدية، مخزون، معدات، مبانٍ، مدينون).
+- **الخصوم (Liabilities):** ما عليها لغيرها (دائنون، قروض، أوراق دفع).
+- **حقوق الملكية (Equity):** حق المالك = رأس المال + الأرباح − المسحوبات.
+## أثر العمليات
+كل عملية تؤثر مرتين على الأقل، لكن المعادلة تبقى متوازنة دائماً.
+> مثال: بدأ أحمد مشروعاً بـ 10,000 نقداً: الأصول (نقدية) +10,000 وحقوق الملكية +10,000. اشترى معدات بـ 4,000 نقداً: أصل زاد وأصل نقص، فالمجموع ثابت. اشترى بضاعة بـ 2,000 بالأجل: الأصول +2,000 والخصوم +2,000.
+! إذا اختلت المعادلة فهناك خطأ في التسجيل.`,
+[['الأصول','Assets','موارد تملكها المنشأة وينتظر منها منفعة مستقبلية.'],['الخصوم','Liabilities','التزامات على المنشأة لأطراف أخرى.'],['حقوق الملكية','Owner\'s equity','حق أصحاب المنشأة في أصولها بعد الخصوم.']],
+[['إذا كانت الأصول 50,000 والخصوم 20,000 فحقوق الملكية:',['70,000','30,000','20,000','50,000'],1,'50,000 − 20,000 = 30,000.'],['شراء بضاعة بالأجل يزيد:',['الأصول والخصوم','الأصول وحقوق الملكية','الخصوم فقط','لا شيء'],0,'زاد المخزون (أصل) وزاد الدائنون (خصم).'],['أي مما يلي خصم؟',['المخزون','الدائنون','النقدية','المعدات'],1,'الدائنون التزام على المنشأة.']]),
+U('القيد المزدوج ودورة المحاسبة',`## مدين ودائن
+كل عملية تُسجل بقيد له طرفان متساويان: **مدين (Debit)** و**دائن (Credit)**.
+## قاعدة الزيادة والنقص
+- **الأصول والمصروفات:** تزيد بالمدين وتنقص بالدائن.
+- **الخصوم وحقوق الملكية والإيرادات:** تزيد بالدائن وتنقص بالمدين.
+## دورة المحاسبة
+1. تحليل المستند ← 2. القيد في **دفتر اليومية** ← 3. الترحيل إلى **دفتر الأستاذ** ← 4. **ميزان المراجعة** (مجموع المدين = مجموع الدائن) ← 5. قيود التسوية ← 6. القوائم المالية ← 7. قيود الإقفال.
+> مثال: بيع بضاعة نقداً بـ 500: من ح/ الصندوق (مدين) 500 إلى ح/ المبيعات (دائن) 500.
+! ميزان المراجعة المتوازن لا يضمن خلو الدفاتر من الأخطاء، فقد توجد أخطاء متعادلة.`,
+[['القيد المزدوج','Double-entry','كل عملية تسجل في حسابين على الأقل بمبلغين متساويين مدين ودائن.'],['دفتر اليومية','Journal','سجل العمليات بالترتيب الزمني.'],['ميزان المراجعة','Trial balance','قائمة بأرصدة الحسابات للتحقق من تساوي المدين والدائن.']],
+[['زيادة حساب الإيرادات تكون في جانب:',['المدين','الدائن','لا تسجل','أي جانب'],1,'الإيرادات تزيد بالدائن.'],['تسجل العملية أولاً في:',['دفتر الأستاذ','ميزان المراجعة','دفتر اليومية','القوائم'],2,'اليومية ثم الأستاذ.'],['مصروف الإيجار يزيد بـ:',['الدائن','المدين','الاثنين','لا يتأثر'],1,'المصروفات تزيد بالمدين.']]),
+U('القوائم المالية',`## القوائم الرئيسية الأربع
+1. **قائمة الدخل:** الإيرادات − المصروفات = صافي الربح أو الخسارة (عن فترة).
+2. **قائمة المركز المالي (الميزانية):** الأصول والخصوم وحقوق الملكية (في لحظة معينة).
+3. **قائمة التغير في حقوق الملكية.**
+4. *
